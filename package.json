@@ -1,0 +1,16 @@
+{
+  "name": "memo-backend",
+  "version": "1.0.0",
+  "main": "hello_world.js",
+  "scripts": {
+    "start": "node hello_world.js",
+    "lint": "node --check hello_world.js",
+    "typecheck": "node --check hello_world.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.13.3"
+  }
+}
